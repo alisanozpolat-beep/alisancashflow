@@ -1,7 +1,7 @@
 {
-  "short_name": "Gemini Finance",
-  "name": "Gemini Financial Advisor",
-  "description": "A modern financial investment dashboard that uses AI to provide market analysis and insights. Track your portfolio and chat with an AI financial assistant for the latest information.",
+  "short_name": "Gemini Finans",
+  "name": "Gemini Finansal Danışman",
+  "description": "Yapay zeka kullanarak piyasa analizi ve öngörüler sunan modern bir finansal yatırım panosu. Portföyünüzü takip edin ve en son bilgiler için yapay zeka finansal asistanınızla sohbet edin.",
   "icons": [
     {
       "src": "https://www.gstatic.com/images/branding/product/1x/gemini_64dp.png",
