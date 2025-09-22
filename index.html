@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Financial Advisor</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0F172A" />
+    <style>
+        :root {
+            --brand-primary: #0F172A;
+            --brand-secondary: #1E293B;
+            --brand-border: #334155;
+            --brand-text-primary: #F1F5F9;
+            --brand-text-secondary: #94A3B8;
+            --brand-accent: #4F46E5;
+            --brand-success: #22C55E;
+            --brand-danger: #EF4444;
+        }
+        body {
+            background-color: var(--brand-primary);
+            color: var(--brand-text-primary);
+            font-family: sans-serif;
+        }
+        /* Simple scrollbar styling for a better look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--brand-secondary);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--brand-border);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              'brand-primary': 'var(--brand-primary)',
+              'brand-secondary': 'var(--brand-secondary)',
+              'brand-border': 'var(--brand-border)',
+              'brand-text-primary': 'var(--brand-text-primary)',
+              'brand-text-secondary': 'var(--brand-text-secondary)',
+              'brand-accent': 'var(--brand-accent)',
+              'brand-success': 'var(--brand-success)',
+              'brand-danger': 'var(--brand-danger)',
+            }
+          }
+        }
+      }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-brand-primary">
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://aistudiocdn.com/react@^19.1.1",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+        "react/": "https://aistudiocdn.com/react@^19.1.1/",
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0",
+        "recharts": "https://aistudiocdn.com/recharts@^3.2.1"
+      }
+    }
+    </script>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

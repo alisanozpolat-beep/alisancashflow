@@ -1,0 +1,23 @@
+{
+  "short_name": "Gemini Finance",
+  "name": "Gemini Financial Advisor",
+  "description": "A modern financial investment dashboard that uses AI to provide market analysis and insights. Track your portfolio and chat with an AI financial assistant for the latest information.",
+  "icons": [
+    {
+      "src": "https://www.gstatic.com/images/branding/product/1x/gemini_64dp.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://www.gstatic.com/images/branding/product/1x/gemini_64dp.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4F46E5",
+  "background_color": "#0F172A"
+}
